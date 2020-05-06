@@ -57,3 +57,8 @@ After you have done the editing, and you are confident enough that the solution 
 
  * You get referral links at the second and fourth level respectively.
  * You will be prompted to submit your solutions at level 3 and 4 to the recruiters and type your personal information.
+
+
+## Problem Insights
+
+Refer to the subsequent pages of this Wiki to learn about more.
