@@ -46,7 +46,7 @@ After you have done the editing, and you are confident enough that the solution 
 
  * **Level 2** - 72 hours (2 problems)
 
- * **Level 3 **- 96 hours (3 problems)
+ * **Level 3** - 96 hours (3 problems)
 
  * **Level 4** - 360 hours (1 problem)
 
