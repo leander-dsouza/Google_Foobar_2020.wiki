@@ -1,8 +1,6 @@
-## Braillie Translation
+## Braille Translation
 
 The whole essence of this problem is to create a lookup table for the Braille alphabet and the English alphabet.
-
-Everything becomes self-explanatory after getting familiarized with the images below.
 
 ![winner](https://user-images.githubusercontent.com/45683974/81262897-48bda300-905c-11ea-90d1-3309e5edb2c9.jpg)
 
@@ -12,4 +10,6 @@ Everything becomes self-explanatory after getting familiarized with the images b
 
 The key (sorry for the pun) for this problem is to develop a key, value based dictionary in which the value is reversed from the key based on ASCII values.
 
-The rest is very self-explanatory.
+## Minion Labour Shifts
+
+The script aims to remove letters based on occurrence. The best way to go about that is to create a dictionary object of Counter() from collections and then use the occurrence as an index of this dictionary to output the required letters.
