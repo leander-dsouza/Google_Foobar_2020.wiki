@@ -13,3 +13,7 @@ The key (sorry for the pun) for this problem is to develop a key, value based di
 ## Minion Labour Shifts
 
 The script aims to remove letters based on occurrence. The best way to go about that is to create a dictionary object of Counter() from collections and then use the occurrence as an index of this dictionary to output the required letters.
+
+## Prison Labor Dodgers
+
+The task at hand is to get unique elements of each set that is not present in the other. This is the exact function of *symmetric_difference*.
