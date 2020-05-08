@@ -16,4 +16,8 @@ The script aims to remove letters based on occurrence. The best way to go about 
 
 ## Prison Labor Dodgers
 
-The task at hand is to get unique elements of each set that is not present in the other. This is the exact function of *symmetric_difference*.
+The task at hand is to get unique elements of each set that is not present in the other. This task is the exact function of *symmetric_difference*.
+
+## Re-ID
+
+Optimize the prime number generation by using the property of primes. That is a number is said to be prime if it is not divisible by the numbers leading to up to the square root of the prime.
