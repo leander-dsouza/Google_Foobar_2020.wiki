@@ -21,3 +21,8 @@ The task at hand is to get unique elements of each set that is not present in th
 ## Re-ID
 
 Optimize the prime number generation by using the property of primes. That is a number is said to be prime if it is not divisible by the numbers leading to up to the square root of the prime.
+
+## The cake is not a lie!
+
+Here we iteratively divide the string into n parts, starting by dividing into a single component and scaling up to n.
+Then we compare each corresponding parts to judge to how valid the string partition is.
